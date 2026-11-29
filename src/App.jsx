@@ -7,6 +7,7 @@ import MusicPlayer from "./components/common/MusicPlayer";
 import Hero from "./components/sections/Hero";
 import Invitation from "./components/sections/Invitation";
 import OurStory from "./components/sections/OurStory";
+import Gallery from "./components/sections/Gallery";
 import WeddingDetails from "./components/sections/WeddingDetails";
 import Entourage from "./components/sections/Entourage";
 import Countdown from "./components/sections/Countdown";
@@ -30,6 +31,7 @@ export default function App() {
             <Hero />
             <Invitation />
             <OurStory />
+            <Gallery />
             <WeddingDetails />
             <Entourage />
             <Countdown />

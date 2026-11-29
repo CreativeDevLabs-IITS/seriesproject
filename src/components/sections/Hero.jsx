@@ -57,46 +57,46 @@ export default function Hero() {
     <section
       id="home"
       ref={sectionRef}
-      className="relative flex h-[100svh] min-h-[640px] w-full items-end justify-center overflow-hidden bg-espresso"
+      className="relative flex h-[100svh] min-h-[640px] w-full items-end justify-center overflow-hidden bg-espresso md:items-center md:justify-end"
     >
       <div ref={imageWrapRef} className="absolute inset-0">
         <img
           ref={imageRef}
           src={photos.heroPrimary.src}
           alt={photos.heroPrimary.alt}
-          className="h-full w-full object-cover object-[68%_22%]"
+          className="h-full w-full object-cover object-[12%_6%]"
           fetchPriority="high"
         />
       </div>
 
       <div
         ref={overlayRef}
-        className="absolute inset-0 opacity-0 bg-gradient-to-b from-espresso/35 via-espresso/15 to-espresso/85"
+        className="absolute inset-0 opacity-0 bg-gradient-to-b from-espresso/35 via-espresso/15 to-espresso/85 md:bg-gradient-to-r md:from-transparent md:via-espresso/10 md:to-espresso/40"
         aria-hidden="true"
       />
       <div className="absolute inset-0 grain" aria-hidden="true" />
 
-      <div className="relative z-10 mx-auto mb-16 flex max-w-xl flex-col items-center border border-ivory/25 bg-espresso/55 px-8 py-9 text-center text-ivory shadow-[0_30px_80px_-35px_rgba(0,0,0,0.65)] backdrop-blur-[3px] sm:mb-20 sm:px-16 sm:py-12">
-        <span ref={eyebrowRef} className="font-body text-[11px] sm:text-sm tracking-[0.35em] uppercase text-champagne">
+      <div className="relative z-10 mx-5 mb-10 flex max-w-xl flex-col items-center border border-ivory/25 bg-espresso/55 px-6 py-6 text-center text-ivory shadow-[0_30px_80px_-35px_rgba(0,0,0,0.65)] backdrop-blur-[3px] sm:mx-auto sm:mb-20 sm:px-16 sm:py-12 md:mx-0 md:mr-10 md:mb-0 md:max-w-sm md:px-10 md:py-10 lg:mr-20 lg:max-w-md">
+        <span ref={eyebrowRef} className="font-body text-[10px] sm:text-sm tracking-[0.3em] sm:tracking-[0.35em] uppercase text-champagne">
           {hero.eyebrow}
         </span>
 
         <h1
           ref={namesRef}
-          className="mt-5 font-display text-4xl sm:text-6xl md:text-7xl leading-[1.05] italic"
+          className="mt-3 font-display text-3xl sm:mt-5 sm:text-6xl md:text-5xl lg:text-6xl leading-[1.05] italic"
         >
           <span className="block">{couple.groom}</span>
-          <span className="my-1 block font-script text-2xl sm:text-3xl not-italic text-rose">&amp;</span>
+          <span className="my-0.5 block font-script text-lg not-italic text-rose sm:my-1 sm:text-3xl">&amp;</span>
           <span className="block">{couple.bride}</span>
         </h1>
 
-        <p ref={subtitleRef} className="mt-5 font-serif text-lg sm:text-xl italic text-champagne">
+        <p ref={subtitleRef} className="mt-3 font-serif text-sm italic text-champagne sm:mt-5 sm:text-xl">
           {hero.subtitle}
         </p>
 
-        <div ref={dateRef} className="mt-6 flex flex-col items-center gap-3">
-          <div className="ornament text-sand w-full max-w-[220px]" aria-hidden="true" />
-          <p className="font-body text-xs sm:text-sm tracking-[0.3em] uppercase text-ivory">
+        <div ref={dateRef} className="mt-4 flex flex-col items-center gap-2 sm:mt-6 sm:gap-3">
+          <div className="ornament text-sand w-full max-w-[180px] sm:max-w-[220px]" aria-hidden="true" />
+          <p className="font-body text-[10px] tracking-[0.25em] uppercase text-ivory sm:text-sm sm:tracking-[0.3em]">
             {wedding.dateLabelShort}
           </p>
         </div>

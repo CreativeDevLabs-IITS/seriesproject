@@ -47,7 +47,7 @@ export default function Navigation() {
           A &amp; M
         </a>
 
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden lg:flex items-center gap-6">
           {navLinks.map((link) => (
             <li key={link.id}>
               <a
@@ -72,7 +72,7 @@ export default function Navigation() {
         <a
           href="#details"
           onClick={scrollToSection("details")}
-          className={`hidden md:inline-flex items-center border px-5 py-2 font-body text-xs tracking-[0.2em] uppercase transition-colors duration-300 ${
+          className={`hidden lg:inline-flex items-center border px-5 py-2 font-body text-xs tracking-[0.2em] uppercase transition-colors duration-300 ${
             scrolled
               ? "border-espresso text-espresso hover:bg-espresso hover:text-ivory"
               : "border-ivory text-ivory hover:bg-ivory hover:text-espresso"
@@ -83,7 +83,7 @@ export default function Navigation() {
 
         <button
           type="button"
-          className={`md:hidden ${textTone}`}
+          className={`lg:hidden ${textTone}`}
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -93,7 +93,7 @@ export default function Navigation() {
       </nav>
 
       <div
-        className={`md:hidden grid transition-[grid-template-rows] duration-400 ease-out ${
+        className={`lg:hidden grid transition-[grid-template-rows] duration-400 ease-out ${
           open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
         }`}
       >
