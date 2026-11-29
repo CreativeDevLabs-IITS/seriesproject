@@ -92,9 +92,9 @@ export const closing = {
 };
 
 export const music = {
-  enabled: false, // flips true automatically once a track is present
+  enabled: true,
   src: "assets/audio/wedding-theme.mp3",
-  title: "Our Song",
+  title: "A Thousand Years (Wedding Version) — Brooklyn Duo",
 };
 
 export const photos = {

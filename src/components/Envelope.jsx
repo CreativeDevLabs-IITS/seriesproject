@@ -4,7 +4,7 @@ import { useReducedMotion } from "../hooks/useReducedMotion";
 import { couple, wedding } from "../data/wedding";
 import FloralOrnament from "./common/FloralOrnament";
 
-export default function Envelope({ onOpen }) {
+export default function Envelope({ onOpen, onRequestPlay }) {
   const overlayRef = useRef(null);
   const envelopeRef = useRef(null);
   const flapRef = useRef(null);
@@ -37,6 +37,7 @@ export default function Envelope({ onOpen }) {
   const handleOpen = () => {
     if (opening) return;
     setOpening(true);
+    onRequestPlay?.();
 
     if (reducedMotion) {
       gsap.to(overlayRef.current, {
