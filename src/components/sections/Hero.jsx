@@ -57,7 +57,7 @@ export default function Hero() {
     <section
       id="home"
       ref={sectionRef}
-      className="relative flex h-[100svh] min-h-[640px] w-full items-end justify-center overflow-hidden bg-espresso md:items-center md:justify-end"
+      className="relative flex h-[100svh] min-h-[640px] w-full items-end justify-center overflow-hidden bg-espresso"
     >
       <div ref={imageWrapRef} className="absolute inset-0">
         <img
@@ -71,19 +71,19 @@ export default function Hero() {
 
       <div
         ref={overlayRef}
-        className="absolute inset-0 opacity-0 bg-gradient-to-b from-espresso/35 via-espresso/15 to-espresso/85 md:bg-gradient-to-r md:from-transparent md:via-espresso/10 md:to-espresso/40"
+        className="absolute inset-0 opacity-0 bg-gradient-to-b from-espresso/35 via-espresso/15 to-espresso/85"
         aria-hidden="true"
       />
       <div className="absolute inset-0 grain" aria-hidden="true" />
 
-      <div className="relative z-10 mx-5 mb-10 flex max-w-xl flex-col items-center border border-ivory/25 bg-espresso/55 px-6 py-6 text-center text-ivory shadow-[0_30px_80px_-35px_rgba(0,0,0,0.65)] backdrop-blur-[3px] sm:mx-auto sm:mb-20 sm:px-16 sm:py-12 md:mx-0 md:mr-10 md:mb-0 md:max-w-sm md:px-10 md:py-10 lg:mr-20 lg:max-w-md">
+      <div className="relative z-10 mx-5 mb-10 flex max-w-xl flex-col items-center border border-ivory/25 bg-espresso/55 px-6 py-6 text-center text-ivory shadow-[0_30px_80px_-35px_rgba(0,0,0,0.65)] backdrop-blur-[3px] sm:mx-auto sm:mb-20 sm:px-16 sm:py-12">
         <span ref={eyebrowRef} className="font-body text-[10px] sm:text-sm tracking-[0.3em] sm:tracking-[0.35em] uppercase text-champagne">
           {hero.eyebrow}
         </span>
 
         <h1
           ref={namesRef}
-          className="mt-3 font-display text-3xl sm:mt-5 sm:text-6xl md:text-5xl lg:text-6xl leading-[1.05] italic"
+          className="mt-3 font-display text-3xl sm:mt-5 sm:text-6xl md:text-7xl leading-[1.05] italic"
         >
           <span className="block">{couple.groom}</span>
           <span className="my-0.5 block font-script text-lg not-italic text-rose sm:my-1 sm:text-3xl">&amp;</span>

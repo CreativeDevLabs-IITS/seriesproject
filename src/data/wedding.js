@@ -219,7 +219,6 @@ export const navLinks = [
   { id: "home", label: "Home" },
   { id: "invitation", label: "Invitation" },
   { id: "story", label: "Our Story" },
-  { id: "gallery", label: "Gallery" },
   { id: "details", label: "Details" },
   { id: "entourage", label: "Entourage" },
   { id: "dress-code", label: "Dress Code" },
