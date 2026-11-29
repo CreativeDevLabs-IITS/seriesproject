@@ -43,7 +43,6 @@ export const ceremony = {
   address: "Matalom, Leyte, Philippines",
   time: "2:00 PM",
   date: wedding.dateLabelLong,
-  mapsUrl: "https://maps.google.com/?q=Saint+Joseph+Parish+Church+Matalom+Leyte",
 };
 
 export const reception = {
@@ -52,7 +51,6 @@ export const reception = {
   address: "Matalom, Leyte, Philippines",
   time: "5:00 PM",
   date: wedding.dateLabelLong,
-  mapsUrl: "https://maps.google.com/?q=SJPC+Multipurpose+Gym+Matalom+Leyte",
 };
 
 export const dressCode = {
@@ -71,9 +69,8 @@ export const dressCode = {
   guidance: [
     {
       title: "Principal Sponsors",
-      // Placeholder — confirm formal attire expectations with the couple.
       description:
-        "Formal attire in the colors above. [Specific attire guidance to be confirmed by the couple.]",
+        "Ladies: a long dress in taupe or mocha. Gentlemen: barong with black slacks.",
     },
     {
       title: "Guests",
@@ -115,11 +112,96 @@ export const photos = {
   },
 };
 
+export const entourage = {
+  heading: "The Wedding Entourage",
+  intro: "With grateful hearts, we honor those who stand beside us on this special day.",
+  parents: {
+    groom: [
+      { role: "Mother", name: "Teresita Pagal" },
+      { role: "Father", name: "Francisco Pagal" },
+    ],
+    bride: [
+      { role: "Mother", name: "Merly Rapanan" },
+      { role: "Uncle", name: "Rolly Omas-as" },
+    ],
+  },
+  bestMan: "Noriel Pil",
+  maidOfHonor: "Rica Mae Rapanan",
+  groomsmen: [
+    "Josh Rubin Plasquita",
+    "Raymond Rapanan",
+    "Jericho Baro",
+    "Joshua Baro",
+    "Red Muraya",
+    "Yohan Amir Muraya",
+    "Joshua Pagal",
+    "Jomar Aureada",
+    "Rexell Garela",
+  ],
+  bridesmaids: [
+    "Rina Mae Rapanan",
+    "Jonalyn Baro",
+    "Sheene Kyle Caintic",
+    "Leandra Margrett Paderes",
+    "Jessica Lutchavez",
+    "Aira Mae Pagal",
+    "Rafunzelle Aureada",
+    "Rosemarie Pagay",
+    "Roselle Mar Timbang",
+  ],
+  flowerGirls: [
+    "Jodie Faith Plasquita",
+    "Savannah Plasquita",
+    "Khielsey Francisco",
+    "Jasmin Avery Golo",
+    "Mars Rolem Timkang",
+    "Aliyah Lavender Muraya",
+  ],
+  littleOnes: [
+    { role: "Bible Bearer", name: "Kaeden Jacob Paderes" },
+    { role: "Ring Bearer", name: "Kiel Francis Pagay" },
+    { role: "Coin Bearer", name: "Nyle Edrick Cancio" },
+  ],
+  aisleCandle: [
+    ["Royeth Omas-as", "Remelyn Omas-as"],
+    ["Angelo Baro", "Toffie Rapanan"],
+    ["Allan Gido", "Merlyn Rapanan"],
+    ["Ariel Lucin", "Shiela Muraya"],
+  ],
+  principalSponsors: [
+    ["Mr. Melchor Aguinsatan", "Mrs. Niña Aguinsatan"],
+    ["Mr. Lucio Godes", "Mrs. Lolita Godes"],
+    ["Mr. Romeo Baro", "Mrs. Cresencia Baro"],
+    ["Mr. Jose Arvin Pada", "Mrs. Jenny Pada"],
+    ["Mr. Rey Saldavia", "Mrs. Anabella Saldavia"],
+    ["Mr. Quintino Pal", "Mrs. Maria Victoria Belk"],
+    ["Mr. Leonardo Penpeña", "Mrs. Ethel Grace Penpeña"],
+    ["Mr. Leo Pagal", "Mrs. Maria Lisa Pagal"],
+    ["Mr. Glendon Ganton", "Mrs. Criselda Ganton"],
+    ["Mr. Aries Joseph Golo", "Mrs. Janice Golo"],
+    ["Mr. Melchor Gare", "Mrs. Anaflor Gare"],
+    ["Mr. Winston Samson", "Mrs. Lolita Samson"],
+  ],
+  secondarySponsors: [
+    { role: "Veil", pair: ["Mr. Jed Lutchavez", "Mrs. Marieta Hitchcock"] },
+    { role: "Cord", pair: ["Mr. Rey Victor Palen", "Mrs. Mira Palen"] },
+    { role: "Candle", pair: ["Mr. Roel Pangatungan", "Mrs. Evelyn Pangatungan"] },
+  ],
+  offertory: [
+    "Ms. Gennylen Fernandez",
+    "Mr. Richard Muraya",
+    "Mr. Dionemecio Muraya",
+    "Mr. Noel Royales",
+    "Ms. Wilma Omas-as",
+  ],
+};
+
 export const navLinks = [
   { id: "home", label: "Home" },
   { id: "invitation", label: "Invitation" },
   { id: "story", label: "Our Story" },
   { id: "details", label: "Details" },
+  { id: "entourage", label: "Entourage" },
   { id: "dress-code", label: "Dress Code" },
   { id: "gifts", label: "Gifts" },
 ];

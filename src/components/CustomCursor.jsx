@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from "react";
+import { Flower2 } from "lucide-react";
 import { gsap } from "../lib/gsap";
 import { useReducedMotion } from "../hooks/useReducedMotion";
 
 const INTERACTIVE_SELECTOR = "a, button, [role='button'], input, textarea, select, [data-cursor-hover]";
 
 export default function CustomCursor() {
-  const dotRef = useRef(null);
-  const ringRef = useRef(null);
+  const wrapRef = useRef(null);
+  const iconRef = useRef(null);
+  const swayTween = useRef(null);
   const [enabled, setEnabled] = useState(
     () => typeof window !== "undefined" && window.matchMedia("(pointer: fine)").matches
   );
@@ -25,18 +27,23 @@ export default function CustomCursor() {
 
     document.body.classList.add("custom-cursor-active");
 
-    const dotSpeed = reducedMotion ? 0 : 0.1;
-    const ringSpeed = reducedMotion ? 0 : 0.45;
-    const setDotX = gsap.quickTo(dotRef.current, "x", { duration: dotSpeed, ease: "power3" });
-    const setDotY = gsap.quickTo(dotRef.current, "y", { duration: dotSpeed, ease: "power3" });
-    const setRingX = gsap.quickTo(ringRef.current, "x", { duration: ringSpeed, ease: "power3" });
-    const setRingY = gsap.quickTo(ringRef.current, "y", { duration: ringSpeed, ease: "power3" });
+    const followSpeed = reducedMotion ? 0 : 0.3;
+    const setX = gsap.quickTo(wrapRef.current, "x", { duration: followSpeed, ease: "power3" });
+    const setY = gsap.quickTo(wrapRef.current, "y", { duration: followSpeed, ease: "power3" });
+
+    if (!reducedMotion) {
+      swayTween.current = gsap.to(iconRef.current, {
+        rotation: 14,
+        duration: 1.6,
+        ease: "sine.inOut",
+        yoyo: true,
+        repeat: -1,
+      });
+    }
 
     const onMove = (e) => {
-      setDotX(e.clientX);
-      setDotY(e.clientY);
-      setRingX(e.clientX);
-      setRingY(e.clientY);
+      setX(e.clientX);
+      setY(e.clientY);
     };
 
     const onOver = (e) => {
@@ -46,10 +53,10 @@ export default function CustomCursor() {
       if (e.target.closest?.(INTERACTIVE_SELECTOR)) setHovering(false);
     };
     const onLeaveWindow = () => {
-      gsap.to([dotRef.current, ringRef.current], { opacity: 0, duration: 0.2 });
+      gsap.to(wrapRef.current, { opacity: 0, duration: 0.2 });
     };
     const onEnterWindow = () => {
-      gsap.to([dotRef.current, ringRef.current], { opacity: 1, duration: 0.2 });
+      gsap.to(wrapRef.current, { opacity: 1, duration: 0.2 });
     };
 
     window.addEventListener("mousemove", onMove);
@@ -65,29 +72,26 @@ export default function CustomCursor() {
       document.removeEventListener("mouseout", onOut);
       document.removeEventListener("mouseleave", onLeaveWindow);
       document.removeEventListener("mouseenter", onEnterWindow);
+      swayTween.current?.kill();
     };
   }, [enabled, reducedMotion]);
 
   if (!enabled) return null;
 
   return (
-    <>
-      <div
-        ref={dotRef}
-        className={`pointer-events-none fixed left-0 top-0 z-[200] h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-terracotta transition-opacity duration-200 ${
-          hovering ? "opacity-0" : "opacity-100"
+    <div
+      ref={wrapRef}
+      className="pointer-events-none fixed left-0 top-0 z-[200] -translate-x-1/2 -translate-y-1/2"
+      aria-hidden="true"
+    >
+      <Flower2
+        ref={iconRef}
+        size={hovering ? 34 : 24}
+        strokeWidth={1.4}
+        className={`transition-[width,height,color] duration-300 ease-out ${
+          hovering ? "text-rose drop-shadow-[0_2px_6px_rgba(184,121,98,0.45)]" : "text-terracotta"
         }`}
-        aria-hidden="true"
       />
-      <div
-        ref={ringRef}
-        className={`pointer-events-none fixed left-0 top-0 z-[200] -translate-x-1/2 -translate-y-1/2 rounded-full border transition-[width,height,background-color,border-color] duration-300 ease-out ${
-          hovering
-            ? "h-14 w-14 border-terracotta bg-terracotta/10"
-            : "h-8 w-8 border-terracotta/60 bg-transparent"
-        }`}
-        aria-hidden="true"
-      />
-    </>
+    </div>
   );
 }

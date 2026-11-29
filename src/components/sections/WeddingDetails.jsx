@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { Calendar, Clock, Landmark, MapPin, PartyPopper } from "lucide-react";
+import { Calendar, Clock, Landmark, PartyPopper } from "lucide-react";
 import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { ceremony, reception } from "../../data/wedding";
@@ -75,16 +75,6 @@ export default function WeddingDetails() {
                     {item.time}
                   </span>
                 </div>
-
-                <a
-                  href={item.mapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-flex items-center gap-2 border border-espresso px-5 py-2 font-body text-xs uppercase tracking-[0.2em] text-espresso transition-colors duration-300 hover:bg-espresso hover:text-ivory"
-                >
-                  <MapPin size={14} />
-                  View on Map
-                </a>
               </div>
             );
           })}
