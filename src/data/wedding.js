@@ -93,40 +93,40 @@ export const closing = {
 
 export const music = {
   enabled: false, // flips true automatically once a track is present
-  src: "/assets/audio/wedding-theme.mp3",
+  src: "assets/audio/wedding-theme.mp3",
   title: "Our Song",
 };
 
 export const photos = {
   heroPrimary: {
-    src: "/assets/photos/couple-arch-standing.webp",
+    src: "assets/photos/couple-arch-standing.webp",
     alt: "Aaron standing behind Mary Ann beneath a floral arch, with open lawn in the background",
   },
   storyPrimary: {
-    src: "/assets/photos/couple-floral-bench.webp",
+    src: "assets/photos/couple-floral-bench.webp",
     alt: "Aaron standing behind Mary Ann seated on a wooden bench beneath a floral arch",
   },
   closingPrimary: {
-    src: "/assets/photos/couple-arch-seated.webp",
+    src: "assets/photos/couple-arch-seated.webp",
     alt: "Aaron embracing Mary Ann as they sit together beneath a floral arch at golden hour",
   },
 };
 
 export const gallery = [
   {
-    src: "/assets/photos/couple-golden-hour.webp",
+    src: "assets/photos/couple-golden-hour.webp",
     alt: "Aaron and Mary Ann standing together in a golden field at sunrise, holding a bouquet",
   },
   {
-    src: "/assets/photos/couple-floral-bench.webp",
+    src: "assets/photos/couple-floral-bench.webp",
     alt: "Aaron standing behind Mary Ann seated on a wooden bench beneath a floral arch",
   },
   {
-    src: "/assets/photos/couple-arch-standing.webp",
+    src: "assets/photos/couple-arch-standing.webp",
     alt: "Aaron standing behind Mary Ann beneath a floral arch, with open lawn in the background",
   },
   {
-    src: "/assets/photos/couple-arch-seated.webp",
+    src: "assets/photos/couple-arch-seated.webp",
     alt: "Aaron embracing Mary Ann as they sit together beneath a floral arch at golden hour",
   },
 ];
