@@ -166,7 +166,7 @@ export const entourage = {
     "Aira Mae Pagal",
     "Rafunzelle Aureada",
     "Rosemarie Pagay",
-    "Roselle Mar Timbang",
+    "Roselle Mar Timkang",
   ],
   flowerGirls: [
     "Jodie Faith Plasquita",
