@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import BouquetIcon from "./common/BouquetIcon";
 import { gsap } from "../lib/gsap";
 import { useReducedMotion } from "../hooks/useReducedMotion";
 
@@ -84,12 +83,17 @@ export default function CustomCursor() {
       className="pointer-events-none fixed left-0 top-0 z-[200] -translate-x-1/2 -translate-y-1/2"
       aria-hidden="true"
     >
-      <BouquetIcon
+      <img
         ref={iconRef}
-        size={hovering ? 38 : 27}
-        strokeWidth={1.3}
-        className={`transition-[width,height,color] duration-300 ease-out ${
-          hovering ? "text-rose drop-shadow-[0_2px_6px_rgba(184,121,98,0.45)]" : "text-terracotta"
+        src="/assets/cursor/bouquet.webp"
+        alt=""
+        width={220}
+        height={220}
+        draggable={false}
+        className={`select-none transition-[width,height,filter] duration-300 ease-out ${
+          hovering
+            ? "w-14 drop-shadow-[0_6px_14px_rgba(184,121,98,0.5)]"
+            : "w-10 drop-shadow-[0_3px_8px_rgba(56,43,37,0.35)]"
         }`}
       />
     </div>
