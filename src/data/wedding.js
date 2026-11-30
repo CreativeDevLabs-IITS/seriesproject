@@ -172,7 +172,7 @@ export const entourage = {
     "Jodie Faith Plasquita",
     "Savannah Plasquita",
     "Khielsey Francisco",
-    "Jasmin Avery Golo",
+    "Jasmine Avery Golo",
     "Mars Rolem Timkang",
     "Aliyah Lavender Muraya",
   ],
@@ -212,6 +212,51 @@ export const entourage = {
     "Mr. Dionemecio Muraya",
     "Mr. Noel Royales",
     "Ms. Wilma Omas-as",
+  ],
+};
+
+export const symbols = {
+  heading: "Symbols of Our Union",
+  eyebrow: "Traditions We Carry",
+  intro:
+    "Each one carried down the aisle by someone we love, holding a meaning of its own in the story of our marriage.",
+  items: [
+    {
+      icon: "BookOpen",
+      title: "The Bible",
+      meaning:
+        "The foundation of our union — a reminder that God's word will guide every step of our marriage.",
+    },
+    {
+      icon: "Gem",
+      title: "The Rings",
+      meaning:
+        "Unbroken circles with no beginning and no end, a promise of a love that never runs out.",
+    },
+    {
+      icon: "Coins",
+      title: "The Coins",
+      meaning:
+        "Entrusted between us as the Arras, a pledge to share all we have and all we will build together.",
+    },
+    {
+      icon: "Feather",
+      title: "The Veil",
+      meaning:
+        "Laid over us both, clothing two lives as one and calling for God's protection over our new family.",
+    },
+    {
+      icon: "Infinity",
+      title: "The Cord",
+      meaning:
+        "Draped around us in the shape of infinity, binding our vows as one that cannot be undone.",
+    },
+    {
+      icon: "Flame",
+      title: "The Candle",
+      meaning:
+        "Two flames lit from one source, a single light we will carry together into every year ahead.",
+    },
   ],
 };
 

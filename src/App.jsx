@@ -9,6 +9,7 @@ import Invitation from "./components/sections/Invitation";
 import OurStory from "./components/sections/OurStory";
 import WeddingDetails from "./components/sections/WeddingDetails";
 import Entourage from "./components/sections/Entourage";
+import WeddingSymbols from "./components/sections/WeddingSymbols";
 import Countdown from "./components/sections/Countdown";
 import DressCode from "./components/sections/DressCode";
 import GiftInfo from "./components/sections/GiftInfo";
@@ -36,6 +37,7 @@ export default function App() {
             <OurStory />
             <WeddingDetails />
             <Entourage />
+            <WeddingSymbols />
             <Countdown />
             <DressCode />
             <GiftInfo />
