@@ -3,6 +3,7 @@ import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { dressCode } from "../../data/wedding";
 import SectionHeading from "../common/SectionHeading";
+import OrnamentDivider from "../common/OrnamentDivider";
 
 export default function DressCode() {
   const sectionRef = useRef(null);
@@ -62,7 +63,7 @@ export default function DressCode() {
               className="border border-taupe/30 bg-champagne/30 px-8 py-8 text-center"
             >
               <h3 className="font-display text-xl text-espresso sm:text-2xl">{item.title}</h3>
-              <div className="ornament my-4 text-taupe" aria-hidden="true" />
+              <OrnamentDivider className="my-4 text-taupe" />
               <p className="font-body text-sm leading-relaxed text-mocha">{item.description}</p>
             </div>
           ))}

@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { couple, hero, wedding, photos } from "../../data/wedding";
+import OrnamentDivider from "../common/OrnamentDivider";
 
 export default function Hero() {
   const sectionRef = useRef(null);
@@ -95,7 +96,7 @@ export default function Hero() {
         </p>
 
         <div ref={dateRef} className="mt-4 flex flex-col items-center gap-2 sm:mt-6 sm:gap-3">
-          <div className="ornament text-sand w-full max-w-[180px] sm:max-w-[220px]" aria-hidden="true" />
+          <OrnamentDivider className="text-sand w-full max-w-[180px] sm:max-w-[220px]" />
           <p className="font-body text-[10px] tracking-[0.25em] uppercase text-ivory sm:text-sm sm:tracking-[0.3em]">
             {wedding.dateLabelShort}
           </p>

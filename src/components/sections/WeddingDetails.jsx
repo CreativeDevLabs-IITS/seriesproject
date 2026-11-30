@@ -4,6 +4,8 @@ import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { ceremony, reception } from "../../data/wedding";
 import SectionHeading from "../common/SectionHeading";
+import OrnamentDivider from "../common/OrnamentDivider";
+import FloralOrnament from "../common/FloralOrnament";
 
 const cards = [
   { ...ceremony, icon: Landmark },
@@ -52,9 +54,11 @@ export default function WeddingDetails() {
               <div
                 key={item.label}
                 data-reveal
-                className="flex flex-col items-center gap-5 border border-taupe/30 bg-ivory px-8 py-12 text-center shadow-[0_20px_50px_-30px_rgba(56,43,37,0.35)]"
+                className="relative flex flex-col items-center gap-5 overflow-hidden border border-taupe/30 bg-ivory px-8 py-12 text-center shadow-[0_20px_50px_-30px_rgba(56,43,37,0.35)]"
               >
-                <Icon className="text-terracotta" size={30} strokeWidth={1.25} />
+                <FloralOrnament className="pointer-events-none absolute -left-4 -top-4 h-16 w-16 text-mocha/25" />
+                <FloralOrnament flip className="pointer-events-none absolute -right-4 -top-4 h-16 w-16 text-mocha/25" />
+                <Icon className="relative text-terracotta" size={30} strokeWidth={1.25} />
                 <span className="font-body text-xs uppercase tracking-[0.3em] text-terracotta">
                   {item.label}
                 </span>
@@ -63,7 +67,7 @@ export default function WeddingDetails() {
                   {item.address}
                 </p>
 
-                <div className="ornament w-full max-w-[160px] text-taupe" aria-hidden="true" />
+                <OrnamentDivider className="w-full max-w-[160px] text-taupe" />
 
                 <div className="flex flex-col items-center gap-2 font-body text-sm text-espresso">
                   <span className="flex items-center gap-2">

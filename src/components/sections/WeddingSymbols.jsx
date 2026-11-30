@@ -4,6 +4,7 @@ import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { symbols } from "../../data/wedding";
 import SectionHeading from "../common/SectionHeading";
+import OrnamentDivider from "../common/OrnamentDivider";
 
 const ICONS = {
   BookOpen,
@@ -56,7 +57,7 @@ export default function WeddingSymbols() {
               >
                 <Icon className="text-terracotta" size={28} strokeWidth={1.25} />
                 <h3 className="font-display text-xl text-espresso sm:text-2xl">{item.title}</h3>
-                <div className="ornament w-full max-w-[120px] text-taupe" aria-hidden="true" />
+                <OrnamentDivider className="w-full max-w-[120px] text-taupe" />
                 <p className="font-body text-sm leading-relaxed text-mocha">{item.meaning}</p>
               </div>
             );

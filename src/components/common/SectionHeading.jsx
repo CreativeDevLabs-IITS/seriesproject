@@ -1,3 +1,5 @@
+import OrnamentDivider from "./OrnamentDivider";
+
 export default function SectionHeading({
   eyebrow,
   title,
@@ -27,7 +29,7 @@ export default function SectionHeading({
       >
         {title}
       </h2>
-      <div className={`ornament w-full max-w-[220px] ${isDark ? "text-sand" : "text-taupe"}`} aria-hidden="true" />
+      <OrnamentDivider className={`w-full max-w-[220px] ${isDark ? "text-sand" : "text-taupe"}`} />
       {description && (
         <p
           className={`font-body text-base sm:text-lg max-w-xl text-balance leading-relaxed ${

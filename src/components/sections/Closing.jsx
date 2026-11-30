@@ -2,6 +2,8 @@ import { useEffect, useRef } from "react";
 import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { couple, wedding, closing, photos } from "../../data/wedding";
+import OrnamentDivider from "../common/OrnamentDivider";
+import BouquetIcon from "../common/BouquetIcon";
 
 export default function Closing() {
   const sectionRef = useRef(null);
@@ -67,11 +69,13 @@ export default function Closing() {
         ref={contentRef}
         className="relative z-10 mx-5 flex max-w-xl flex-col items-center border border-ivory/25 bg-espresso/60 px-6 py-6 text-center text-ivory shadow-[0_30px_80px_-35px_rgba(0,0,0,0.65)] backdrop-blur-[3px] sm:mx-auto sm:px-14 sm:py-12"
       >
+        <BouquetIcon data-reveal size={26} strokeWidth={1.1} className="mb-4 text-sand sm:mb-5" />
+
         <p data-reveal className="font-serif text-base italic leading-relaxed text-champagne sm:text-2xl">
           {closing.message}
         </p>
 
-        <div data-reveal className="ornament my-4 w-full max-w-[160px] text-sand sm:my-6 sm:max-w-[200px]" aria-hidden="true" />
+        <OrnamentDivider data-reveal className="my-4 w-full max-w-[160px] text-sand sm:my-6 sm:max-w-[200px]" />
 
         <h2 data-reveal className="font-display text-2xl italic sm:text-4xl md:text-5xl">
           {couple.fullNames}

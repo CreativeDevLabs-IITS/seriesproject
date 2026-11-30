@@ -3,12 +3,13 @@ import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { entourage } from "../../data/wedding";
 import SectionHeading from "../common/SectionHeading";
+import OrnamentDivider from "../common/OrnamentDivider";
 
 function BlockHeading({ children }) {
   return (
     <div className="flex flex-col items-center gap-3">
       <h3 className="font-display text-xl text-espresso sm:text-2xl">{children}</h3>
-      <div className="ornament w-full max-w-[140px] text-taupe" aria-hidden="true" />
+      <OrnamentDivider className="w-full max-w-[140px] text-taupe" />
     </div>
   );
 }

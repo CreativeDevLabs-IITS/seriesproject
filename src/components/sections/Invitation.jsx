@@ -3,6 +3,7 @@ import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { couple, invitation, wedding } from "../../data/wedding";
 import FloralOrnament from "../common/FloralOrnament";
+import OrnamentDivider from "../common/OrnamentDivider";
 
 export default function Invitation() {
   const sectionRef = useRef(null);
@@ -54,7 +55,7 @@ export default function Invitation() {
           {invitation.intro}
         </p>
 
-        <div data-reveal className="ornament my-8 text-taupe" aria-hidden="true" />
+        <OrnamentDivider data-reveal className="my-8 text-taupe" />
 
         <h2 data-reveal className="font-display text-4xl tracking-wide text-espresso sm:text-5xl">
           {couple.fullNames}

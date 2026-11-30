@@ -3,6 +3,8 @@ import { gsap } from "../../lib/gsap";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import { useCountdown } from "../../hooks/useCountdown";
 import { wedding, couple } from "../../data/wedding";
+import OrnamentDivider from "../common/OrnamentDivider";
+import FloralOrnament from "../common/FloralOrnament";
 
 const units = [
   { key: "days", label: "Days" },
@@ -48,6 +50,15 @@ export default function Countdown() {
       className="relative overflow-hidden bg-espresso px-5 py-24 text-ivory sm:py-32"
     >
       <div className="absolute inset-0 grain" aria-hidden="true" />
+      <FloralOrnament
+        data-reveal
+        className="absolute -left-4 top-10 h-20 w-20 text-sand/50 sm:left-6 sm:h-28 sm:w-28"
+      />
+      <FloralOrnament
+        data-reveal
+        flip
+        className="absolute -right-4 top-10 h-20 w-20 rotate-180 text-sand/50 sm:right-6 sm:h-28 sm:w-28"
+      />
       <div className="relative mx-auto max-w-4xl text-center">
         <span data-reveal className="font-body text-xs tracking-[0.35em] uppercase text-rose">
           {wedding.dateLabelShort}
@@ -55,7 +66,7 @@ export default function Countdown() {
         <h2 data-reveal className="mt-4 font-display text-4xl italic sm:text-5xl md:text-6xl">
           Counting Down to Forever
         </h2>
-        <div data-reveal className="ornament mx-auto mt-6 w-full max-w-[220px] text-sand" aria-hidden="true" />
+        <OrnamentDivider data-reveal className="mx-auto mt-6 w-full max-w-[220px] text-sand" />
 
         {time.done ? (
           <p data-reveal className="mt-14 font-serif text-2xl italic text-champagne sm:text-3xl">

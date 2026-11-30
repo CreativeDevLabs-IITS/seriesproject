@@ -1,10 +1,11 @@
-export default function FloralOrnament({ className = "", flip = false }) {
+export default function FloralOrnament({ className = "", flip = false, ...rest }) {
   return (
     <svg
       viewBox="0 0 120 120"
       className={`${className} ${flip ? "-scale-x-100" : ""}`}
       fill="none"
       aria-hidden="true"
+      {...rest}
     >
       <path
         d="M6 6c20 4 34 10 44 22 8 10 12 22 12 36"
