@@ -85,7 +85,7 @@ export default function CustomCursor() {
     >
       <img
         ref={iconRef}
-        src="/assets/cursor/bouquet.webp"
+        src="assets/cursor/bouquet.webp"
         alt=""
         width={220}
         height={220}
